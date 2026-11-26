@@ -1,0 +1,9 @@
+ALERTA | Partición: 1 | Offset: 1 | Vehículo: CAM-04 | Temp: -16.5°C | Lat: 37.4009 | Lon: -5.9647 | Timestamp: 2026-11-26T19:29:13Z
+ALERTA | Partición: 1 | Offset: 7 | Vehículo: CAM-04 | Temp: -15.5°C | Lat: 37.4012 | Lon: -5.9652 | Timestamp: 2026-11-26T19:29:19Z
+ALERTA | Partición: 0 | Offset: 4 | Vehículo: CAM-03 | Temp: -16.8°C | Lat: 37.3743 | Lon: -5.971 | Timestamp: 2026-11-26T19:29:20Z
+ALERTA | Partición: 0 | Offset: 6 | Vehículo: CAM-03 | Temp: -14.4°C | Lat: 37.3741 | Lon: -5.9701 | Timestamp: 2026-11-26T19:29:24Z
+ALERTA | Partición: 0 | Offset: 8 | Vehículo: CAM-03 | Temp: -16.7°C | Lat: 37.3733 | Lon: -5.9703 | Timestamp: 2026-11-26T19:29:28Z
+ALERTA | Partición: 1 | Offset: 17 | Vehículo: CAM-04 | Temp: -14.2°C | Lat: 37.4018 | Lon: -5.9653 | Timestamp: 2026-11-26T19:29:29Z
+ALERTA | Partición: 0 | Offset: 9 | Vehículo: CAM-03 | Temp: -14.4°C | Lat: 37.3738 | Lon: -5.9707 | Timestamp: 2026-11-26T19:29:30Z
+ALERTA | Partición: 1 | Offset: 26 | Vehículo: CAM-02 | Temp: -17.0°C | Lat: 37.3921 | Lon: -5.9923 | Timestamp: 2026-11-26T19:29:38Z
+ALERTA | Partición: 1 | Offset: 28 | Vehículo: CAM-02 | Temp: -16.0°C | Lat: 37.3923 | Lon: -5.9926 | Timestamp: 2026-11-26T19:29:40Z
